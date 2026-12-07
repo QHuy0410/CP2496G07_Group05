@@ -1,0 +1,843 @@
+
+/* =========================================
+   FAKENUT BAKERY - STRAWBERRY MILK THEME
+   Hong dau - Dau sua - Be - Nau chocolate
+========================================= */
+.brand-logo {
+    width: 88px;
+    height: 88px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: #fff;
+    padding: 3px;
+    flex-shrink: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /* Màu thương hiệu */
+    --brown: #5A3B32;
+    --cream: #FFF8F5;
+    --muted: #A58D91;
+    --line: #F0E2DF;
+
+    /* Màu hồng thương hiệu */
+    --pink: #E78391;
+    --pink-dark: #D9677C;
+    --pink-light: #FCE3E7;
+
+    /* Màu be sữa */
+    --beige: #F5E8D8;
+    --beige-light: #FCF5ED;
+
+    /* Màu chữ */
+    --text: #49343A;
+    --text-light: #A58D91;
+
+    /* Màu nền */
+    --white: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--text);
+    font: 14px 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.layout {
+    min-height: 100vh;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 250px;
+    background: var(--white);
+    border-right: 1px solid var(--line);
+    padding: 22px 15px 15px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    z-index: 4;
+}
+
+/* Logo thương hiệu */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 8px 23px;
+    border-bottom: 1px solid var(--line);
+    font: 19px 'Playfair Display', serif;
+    color: var(--brown);
+}
+
+.brand b {
+    color: var(--pink-dark);
+}
+
+.brand small {
+    display: block;
+    font: 600 9px 'DM Sans';
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    background: var(--pink-light);
+    color: var(--pink-dark);
+    display: grid;
+    place-items: center;
+    font-size: 19px;
+}
+
+/* Tiêu đề nhóm menu */
+
+.nav-caption {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+    font-weight: 700;
+    color: #B99FA0;
+    padding: 17px 10px 6px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+/* Menu bình thường */
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 9px 11px;
+    border-radius: 8px;
+    color: #79645E;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav-item i {
+    width: 17px;
+    text-align: center;
+    color: #B39A91;
+}
+
+/* Menu hover và đang chọn */
+
+.nav-item:hover,
+.nav-item.active {
+    background: var(--pink-light);
+    color: var(--pink-dark);
+}
+
+.nav-item.active {
+    font-weight: 700;
+}
+
+.nav-item.active i,
+.nav-item:hover i {
+    color: var(--pink-dark);
+}
+
+/* Khu vực cuối sidebar */
+
+.side-bottom {
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.store {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background: var(--beige-light);
+    border-radius: 9px;
+    color: var(--pink-dark);
+}
+
+.store b,
+.store small {
+    display: block;
+}
+
+.store b {
+    font-size: 11px;
+    color: var(--brown);
+}
+
+.store small {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+.logout {
+    display: flex;
+    gap: 9px;
+    padding: 13px 10px 3px;
+    color: var(--pink-dark);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.main {
+    margin-left: 250px;
+}
+
+.topbar {
+    height: 65px;
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+.crumb {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.crumb i {
+    font-size: 9px;
+    margin: 0 10px;
+    color: var(--pink);
+}
+
+.crumb b {
+    color: var(--brown);
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--pink-light);
+    color: var(--pink-dark);
+    display: grid;
+    place-items: center;
+}
+
+.profile b,
+.profile small {
+    display: block;
+}
+
+.profile b {
+    font-size: 11px;
+    color: var(--brown);
+}
+
+.profile small {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.content {
+    max-width: 1500px;
+    margin: auto;
+    padding: 29px 32px 18px;
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: var(--pink-dark);
+    margin: 0 0 6px;
+}
+
+h1,
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--brown);
+    margin: 0;
+}
+
+h1 {
+    font-size: 27px;
+}
+
+h1 em {
+    font: 20px sans-serif;
+    color: var(--pink);
+}
+
+.welcome p:not(.eyebrow) {
+    font-size: 11px;
+    color: var(--muted);
+    margin: 7px 0 0;
+}
+
+/* Nút chính */
+
+.button {
+    background: var(--pink-dark);
+    color: white;
+    padding: 11px 15px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #C9546C;
+    box-shadow: 0 4px 12px #E7839130;
+}
+
+.button i {
+    margin-right: 6px;
+}
+
+/* =========================================
+   THỐNG KÊ DASHBOARD
+========================================= */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 17px;
+}
+
+.stat,
+.panel {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.stat {
+    padding: 16px 17px;
+    min-height: 135px;
+    transition: 0.2s;
+}
+
+.stat:hover {
+    border-color: #EFC8CE;
+    box-shadow: 0 5px 18px #5A3B320A;
+}
+
+.stat-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+}
+
+/* Các màu icon */
+
+.pink {
+    background: #FCE3E7;
+    color: #D9677C;
+}
+
+.peach {
+    background: #F9EBDD;
+    color: #C58C60;
+}
+
+.green {
+    background: #E8F1E9;
+    color: #73977B;
+}
+
+.purple {
+    background: #F0EAF8;
+    color: #9880BA;
+}
+
+.stat p {
+    font-size: 11px;
+    color: #947F7C;
+    margin: 12px 0 4px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 22px;
+    color: var(--brown);
+}
+
+.stat strong small {
+    font-size: 10px;
+}
+
+.stat > small {
+    display: block;
+    font-size: 9px;
+    color: #B5A3A1;
+    margin-top: 5px;
+}
+
+/* =========================================
+   BIỂU ĐỒ VÀ TRUY CẬP NHANH
+========================================= */
+
+.middle {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.panel {
+    padding: 18px;
+}
+
+.panel-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 17px;
+}
+
+.tag {
+    font-size: 9px;
+    color: #A58D91;
+    background: var(--beige-light);
+    padding: 6px 8px;
+    border-radius: 20px;
+}
+
+/* Biểu đồ trống */
+
+.chart-empty {
+    height: 165px;
+    background: linear-gradient(
+        #FFFAF8,
+        #FFF3F1
+    );
+    border: 1px dashed #EBCDD0;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    color: var(--muted);
+}
+
+.chart-empty i {
+    font-size: 24px;
+    color: var(--pink);
+    margin-bottom: 9px;
+}
+
+.chart-empty b {
+    font-size: 12px;
+    color: var(--brown);
+}
+
+.chart-empty span {
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.chart-foot {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-top: 12px;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.chart-foot a {
+    margin-left: auto;
+    color: var(--pink-dark);
+    font-weight: 700;
+}
+
+.chart-foot a i {
+    margin-left: 5px;
+}
+
+/* Truy cập nhanh */
+
+.quick {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #F5EBE9;
+}
+
+.quick:last-child {
+    border: 0;
+}
+
+.quick > i:first-child {
+    font-size: 16px;
+    width: 25px;
+    text-align: center;
+}
+
+.quick span {
+    flex: 1;
+}
+
+.quick b,
+.quick small {
+    display: block;
+}
+
+.quick b {
+    font-size: 11px;
+    color: var(--brown);
+}
+
+.quick small {
+    font-size: 9px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+.quick > i:last-child {
+    font-size: 9px;
+    color: #B9A5A2;
+}
+
+/* Màu icon truy cập nhanh */
+
+.pink-text {
+    color: var(--pink-dark);
+}
+
+.peach-text {
+    color: #C58C60;
+}
+
+.purple-text {
+    color: #9880BA;
+}
+
+.green-text {
+    color: #73977B;
+}
+
+/* =========================================
+   DANH MỤC QUẢN LÝ
+========================================= */
+
+.modules {
+    margin-bottom: 17px;
+}
+
+.sub {
+    font-size: 10px;
+    color: var(--muted);
+    margin: 5px 0 0;
+}
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.module-grid a {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 12px;
+    min-height: 105px;
+    transition: 0.2s;
+}
+
+.module-grid a:hover {
+    border-color: var(--pink);
+    background: #FFFCFB;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px #E7839115;
+}
+
+.module-grid i {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 9px;
+    font-size: 13px;
+}
+
+.module-grid b,
+.module-grid small {
+    display: block;
+}
+
+.module-grid b {
+    font-size: 10px;
+    color: var(--brown);
+}
+
+.module-grid small {
+    font-size: 9px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+/* Nền icon danh mục */
+
+.pink-bg {
+    background: #FCE3E7;
+    color: #D9677C;
+}
+
+.peach-bg {
+    background: #F9EBDD;
+    color: #C58C60;
+}
+
+.green-bg {
+    background: #E8F1E9;
+    color: #73977B;
+}
+
+.purple-bg {
+    background: #F0EAF8;
+    color: #9880BA;
+}
+
+.yellow-bg {
+    background: #FAF1D9;
+    color: #B69A4E;
+}
+
+/* =========================================
+   TÊN BÁNH VÀ SẢN PHẨM
+========================================= */
+
+/* Tên bánh mặc định: nâu chocolate */
+
+.product-name,
+.cake-name {
+    color: var(--brown);
+    font-weight: 700;
+}
+
+/* Phần tên bánh muốn nhấn màu hồng */
+
+.product-name .pink-name,
+.cake-name .pink-name {
+    color: var(--pink-dark);
+}
+
+/* Tên bánh màu nâu */
+
+.product-name .brown-name,
+.cake-name .brown-name {
+    color: var(--brown);
+}
+
+/* Giá bánh */
+
+.product-price {
+    color: var(--pink-dark);
+    font-weight: 700;
+}
+
+/* Mô tả bánh */
+
+.product-description {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Nhãn sản phẩm */
+
+.product-badge {
+    background: var(--pink-light);
+    color: var(--pink-dark);
+    border-radius: 20px;
+    padding: 4px 9px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px 18px;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 9px;
+    padding: 7px 1px;
+}
+
+.footer b {
+    color: var(--brown);
+}
+
+.footer i {
+    color: var(--pink);
+}
+
+.footer small {
+    width: 100%;
+    text-align: center;
+    color: #B5A3A1;
+    margin-top: 5px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:1050px) {
+    .sidebar {
+        width: 220px;
+    }
+
+    .main {
+        margin-left: 220px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .module-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width:740px) {
+    .sidebar {
+        width: 60px;
+        padding: 16px 7px;
+    }
+
+    .brand {
+        padding: 0 2px 18px;
+    }
+
+    .brand > span:last-child,
+    .nav-caption,
+    .nav-item {
+        font-size: 0;
+    }
+
+    .nav-item {
+        justify-content: center;
+        padding: 12px 4px;
+    }
+
+    .nav-item i {
+        font-size: 15px;
+    }
+
+    .store,
+    .logout {
+        font-size: 0;
+        justify-content: center;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .store span {
+        display: none;
+    }
+
+    .main {
+        margin-left: 60px;
+    }
+
+    .topbar {
+        padding: 0 13px;
+    }
+
+    .content {
+        padding: 20px 13px;
+    }
+
+    .middle {
+        grid-template-columns: 1fr;
+    }
+
+    .module-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome {
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .welcome h1 {
+        font-size: 21px;
+    }
+
+    .button {
+        white-space: nowrap;
+        padding: 10px;
+    }
+
+    .stats {
+        gap: 9px;
+    }
+}
